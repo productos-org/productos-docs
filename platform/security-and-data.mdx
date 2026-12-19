@@ -7,7 +7,7 @@ This page describes how ProductOS authenticates you, where your data lives, and 
 
 ## Authentication
 
-All ProductOS surfaces share a single authentication layer, powered by Better Auth and backed by a shared Postgres database. You sign in once and your session works across `beta.productos.dev`, `develop.productos.dev`, and `design.productos.dev`: session cookies are set at the `.productos.dev` domain level, so moving between surfaces never asks you to log in again.
+All ProductOS surfaces share a single authentication layer, powered by Better Auth and backed by a shared Postgres database. You sign in once at `beta.productos.dev` and your session works on every ProductOS address: session cookies are set at the `.productos.dev` domain level, so moving between surfaces never asks you to log in again.
 
 Supported sign-in methods:
 
